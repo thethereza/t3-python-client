@@ -23,7 +23,7 @@ pip install t3-python-client
 Install directly from the GitHub repository:
 
 ```bash
-pip install git+https://github.com/yourusername/t3-python-client.git
+pip install git+https://github.com/thethereza/t3-python-client.git
 ```
 
 ### 3. Install from Source (Development)
@@ -32,7 +32,7 @@ Clone the repository and install in editable mode:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/t3-python-client.git
+git clone https://github.com/thethereza/t3-python-client.git
 cd t3-python-client
 
 # Install in editable mode
@@ -165,7 +165,7 @@ pip install --upgrade t3-python-client
 Or from GitHub:
 
 ```bash
-pip install --upgrade git+https://github.com/yourusername/t3-python-client.git
+pip install --upgrade git+https://github.com/thethereza/t3-python-client.git
 ```
 
 ## Development Installation
@@ -174,7 +174,7 @@ For development work:
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/t3-python-client.git
+git clone https://github.com/thethereza/t3-python-client.git
 cd t3-python-client
 
 # Install with dev dependencies

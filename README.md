@@ -30,7 +30,7 @@ pip install t3-python-client
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/t3-python-client.git
+git clone https://github.com/thethereza/t3-python-client.git
 cd t3-python-client
 pip install -e .
 ```
@@ -38,7 +38,7 @@ pip install -e .
 ### Direct Installation from GitHub
 
 ```bash
-pip install git+https://github.com/yourusername/t3-python-client.git
+pip install git+https://github.com/thethereza/t3-python-client.git
 ```
 
 ## Getting Your Credentials

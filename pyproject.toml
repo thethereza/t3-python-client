@@ -55,8 +55,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/t3-python-client"
-"Bug Tracker" = "https://github.com/yourusername/t3-python-client/issues"
+Homepage = "https://github.com/thethereza/t3-python-client"
+"Bug Tracker" = "https://github.com/thethereza/t3-python-client/issues"
 "Original Work" = "https://github.com/vibheksoni/t3router"
 
 [tool.setuptools]

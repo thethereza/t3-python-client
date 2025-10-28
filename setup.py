@@ -17,9 +17,9 @@ setup(
     description="Python client for t3.chat API - Access 50+ AI models including Claude, GPT-4, Gemini, and more",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/t3-python-client",  # Update with actual repo URL
+    url="https://github.com/thethereza/t3-python-client",
     project_urls={
-        "Bug Tracker": "https://github.com/yourusername/t3-python-client/issues",
+        "Bug Tracker": "https://github.com/thethereza/t3-python-client/issues",
         "Original Work": "https://github.com/vibheksoni/t3router",
     },
     classifiers=[

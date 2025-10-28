@@ -5,7 +5,7 @@ Example usage of the T3 Chat Client
 Make sure to set T3_COOKIES and T3_SESSION_ID environment variables before running.
 """
 
-from t3_client import T3Client, Config, ReasoningEffort
+from t3_python_client import T3Client, Config, ReasoningEffort
 
 
 def basic_example():

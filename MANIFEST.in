@@ -1,0 +1,5 @@
+include README.md
+include LICENSE
+include requirements.txt
+include SUMMARY.md
+recursive-include t3_python_client *.html

@@ -21,17 +21,35 @@ This is a derivative work of [t3router](https://github.com/vibheksoni/t3router) 
 
 ## Installation
 
+### From PyPI (Recommended - Coming Soon)
+
 ```bash
-pip install requests
+pip install t3-python-client
 ```
 
-Download `t3_client.py` from this repository.
+### From Source
+
+```bash
+git clone https://github.com/yourusername/t3-python-client.git
+cd t3-python-client
+pip install -e .
+```
+
+### Direct Installation from GitHub
+
+```bash
+pip install git+https://github.com/yourusername/t3-python-client.git
+```
 
 ## Getting Your Credentials
 
 ### Option 1: Use the Bookmarklet (Easiest)
 
-1. Open `extract_credentials.html` in your browser
+1. Download the credential extraction tool:
+   ```bash
+   python -c "import t3_python_client; import shutil; shutil.copy(t3_python_client.__path__[0] + '/extract_credentials.html', '.')"
+   ```
+   Or find `extract_credentials.html` in the package installation directory, then open it in your browser
 2. Drag the blue "Extract T3 Credentials" button to your bookmarks bar
 3. Go to [t3.chat](https://t3.chat) (make sure you're logged in)
 4. Click the bookmark
@@ -63,7 +81,7 @@ T3_SESSION_ID="your_session_id_here"
 ## Quick Start
 
 ```python
-from t3_client import T3Client
+from t3_python_client import T3Client
 
 # Initialize from environment variables
 client = T3Client.from_env()
@@ -79,7 +97,7 @@ print(response)
 ### Basic Query
 
 ```python
-from t3_client import T3Client
+from t3_python_client import T3Client
 
 client = T3Client.from_env()
 client.init()
@@ -131,7 +149,7 @@ response = client.query("Hello!")  # Uses claude-4-opus
 ### Advanced Configuration
 
 ```python
-from t3_client import Config, ReasoningEffort
+from t3_python_client import Config, ReasoningEffort
 
 config = Config(
     reasoning_effort=ReasoningEffort.HIGH,
